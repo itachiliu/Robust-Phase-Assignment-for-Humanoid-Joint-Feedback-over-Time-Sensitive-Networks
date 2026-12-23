@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+/*.csv
+/batch/*.csv
+!/batch/selected.csv
+/batch/logs/
+/batch/test.ini
+/batch/completed.txt
+/inet/completed.txt
+/inet/trace.txt
+/batch/trace.txt
+Makefile
+out/
+results/
+replay
+replay.exe
